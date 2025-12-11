@@ -1,0 +1,10 @@
+{
+  "projectName": "VampireCoder",
+  "description": "Data Weaver project - Vampire-themed coding productivity tracker",
+  "theme": "dracula",
+  "features": {
+    "dataVisualization": true,
+    "vampireTheme": true,
+    "correlationAnalysis": true
+  }
+}
